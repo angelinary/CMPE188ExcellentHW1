@@ -1,0 +1,18 @@
+[
+  {
+    "series": "BigQuery Linear Regression",
+    "level": 1,
+    "id": "bq_linreg_penguin_body_mass",
+    "algorithm": "Linear Regression with BigQuery Data",
+    "description": "Loads penguin data from BigQuery and predicts body mass using PyTorch linear regression.",
+    "interface_protocol": "pytorch_task_v1"
+  },
+  {
+    "series": "BigQuery Logistic Regression",
+    "level": 1,
+    "id": "bq_logreg_penguin_species",
+    "algorithm": "Logistic Regression with BigQuery Data",
+    "description": "Loads penguin data from BigQuery and classifies penguin species using PyTorch logistic regression.",
+    "interface_protocol": "pytorch_task_v1"
+  }
+]
